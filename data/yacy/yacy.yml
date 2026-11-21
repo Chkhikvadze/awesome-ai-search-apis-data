@@ -1,0 +1,13 @@
+name: "YaCy"
+description: "YaCy is a decentralized, peer-to-peer search engine that can be self-hosted. It builds a distributed index and offers a local search API. Open source and free to deploy."
+source_url: "https://yacy.net/"
+category: "Open-Source Search Engines"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "p2p"
+  - "decentralized"
+icon_url: "https://icons.duckduckgo.com/ip3/yacy.net.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://yacy.net/>\n- Repository: <https://github.com/yacy/yacy>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-11-21 01:08"

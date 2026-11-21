@@ -1,0 +1,13 @@
+name: "ScraperAPI"
+description: "ScraperAPI handles proxy rotation, browsers, and CAPTCHAs to scrape web pages via a simple API. It targets developers building data pipelines for LLMs. Freemium with paid tiers."
+source_url: "https://scraperapi.com/"
+category: "Crawl & Extract APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+  - "scraping"
+  - "proxies"
+icon_url: "https://icons.duckduckgo.com/ip3/scraperapi.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://scraperapi.com/>\n"
+updated_at: "2026-11-21 01:08"

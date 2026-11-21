@@ -1,0 +1,13 @@
+name: "You.com API"
+description: "You.com offers an API for its AI answer engine, enabling web-grounded responses with citations. It is intended for developers building search and chat experiences. Paid API access."
+source_url: "https://you.com/"
+category: "Answer Engines with APIs"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "answer-engine"
+  - "citations"
+icon_url: "https://icons.duckduckgo.com/ip3/you.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://you.com/>\n"
+updated_at: "2026-11-21 01:08"

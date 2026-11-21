@@ -1,0 +1,13 @@
+name: "Crawlbase"
+description: "Crawlbase is a web scraping API that manages proxies and browsers to extract page content. It offers synchronous and asynchronous scraping for developers. Freemium with paid usage tiers."
+source_url: "https://crawlbase.com/"
+category: "Crawl & Extract APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+  - "scraping"
+  - "proxies"
+icon_url: "https://icons.duckduckgo.com/ip3/crawlbase.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://crawlbase.com/>\n"
+updated_at: "2026-11-21 01:08"

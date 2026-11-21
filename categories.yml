@@ -1,0 +1,12 @@
+- id: search-apis-for-llms
+  name: "Search APIs for LLMs"
+- id: serp-apis
+  name: "SERP APIs"
+- id: crawl-and-extract-apis
+  name: "Crawl & Extract APIs"
+- id: deep-research-apis
+  name: "Deep-Research APIs"
+- id: open-source-search-engines
+  name: "Open-Source Search Engines"
+- id: answer-engines-with-apis
+  name: "Answer Engines with APIs"

@@ -1,0 +1,62 @@
+- id: api
+  name: "API"
+- id: ai-powered
+  name: "AI-Powered"
+- id: freemium
+  name: "Freemium"
+- id: paid
+  name: "Paid"
+- id: enterprise
+  name: "Enterprise"
+- id: research
+  name: "Research"
+- id: independent-index
+  name: "Independent Index"
+- id: answer-engine
+  name: "Answer Engine"
+- id: serp
+  name: "SERP"
+- id: google
+  name: "Google"
+- id: scraping
+  name: "Scraping"
+- id: free-plan
+  name: "Free Plan"
+- id: reader
+  name: "Reader"
+- id: extract
+  name: "Extract"
+- id: crawl
+  name: "Crawl"
+- id: llm
+  name: "LLM"
+- id: citations
+  name: "Citations"
+- id: agents
+  name: "Agents"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: metasearch
+  name: "Metasearch"
+- id: privacy
+  name: "Privacy"
+- id: search-engine
+  name: "Search Engine"
+- id: automation
+  name: "Automation"
+- id: cloud
+  name: "Cloud"
+- id: proxy
+  name: "Proxy"
+- id: structured-data
+  name: "Structured Data"
+- id: proxies
+  name: "Proxies"
+- id: real-time
+  name: "Real-Time"
+- id: p2p
+  name: "P2P"
+- id: decentralized
+  name: "Decentralized"

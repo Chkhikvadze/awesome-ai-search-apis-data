@@ -1,0 +1,13 @@
+name: "SearchAPI"
+description: "SearchAPI provides real-time SERP data from Google, Bing, and other engines in JSON format. It is designed for SEO tools and LLM search grounding. Freemium with paid plans."
+source_url: "https://searchapi.com/"
+category: "SERP APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+  - "serp"
+  - "real-time"
+icon_url: "https://icons.duckduckgo.com/ip3/searchapi.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://searchapi.com/>\n"
+updated_at: "2026-11-21 01:08"
