@@ -1,0 +1,31 @@
+name: Fess
+description: Powerful and easily deployable Enterprise Search Server. Open
+  source under the Apache-2.0 license.
+source_url: https://fess.codelibs.org/
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - enterprise
+featured: false
+markdown: |-
+  # Fess
+
+  Fess is a powerful and easily deployable Enterprise Search Server.
+
+  ## Deployment
+
+  Supports Java and Docker deployment.
+
+  ## License
+
+  Apache-2.0 License.
+
+  ## Repository
+
+  Source code available on GitHub.
+brand: CodeLibs
+brand_logo_url: https://fess.codelibs.org/images/logo.png
+images: []
+updated_at: 2026-11-29 00:50

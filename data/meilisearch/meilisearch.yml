@@ -1,0 +1,39 @@
+name: MeiliSearch
+description: Ultra relevant, instant and typo-tolerant full-text search API.
+  Open source under the MIT license.
+source_url: https://meilisearch.com/
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - api
+featured: true
+markdown: >-
+  # MeiliSearch
+
+
+  MeiliSearch is an ultra relevant, instant and typo-tolerant full-text search
+  API.
+
+
+  ## Deployment
+
+
+  Supports Rust, Docker, deb deployment.
+
+
+  ## License
+
+
+  MIT License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: Meili
+brand_logo_url: https://meilisearch.com/logo.svg
+images: []
+updated_at: 2026-11-29 00:50

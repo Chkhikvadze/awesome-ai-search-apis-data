@@ -1,0 +1,45 @@
+name: DeadlockHosting
+description: DeadlockHosting is an AI web search API service launched in January
+  2025 that provides web search capabilities with DeepSeek-V3 and
+  DeepSeek-R1-llama70b models. It supports function calling and allows toggling
+  web search on/off, with pricing at $1.15 per 1M tokens and search included.
+source_url: https://www.deadlockhosting.com/
+category: Search APIs for LLMs
+tags:
+  - API
+  - AI-Powered
+  - Paid
+markdown: >-
+  ## Overview
+
+
+  DeadlockHosting is an AI-powered web search API service that integrates LLMs
+  with web search capabilities.
+
+
+  ## Features
+
+
+  - Web search with LLM summarization
+
+  - Function calling support
+
+  - Turn Web Search On/Off toggle
+
+  - Models: DeepSeek-V3, DeepSeek-R1-llama70b
+
+
+  ## Pricing
+
+
+  - Token Price: $1.15 per 1M tokens
+
+  - Search Price: Included (no additional charge per search request)
+
+
+  ## Launch Date
+
+
+  January 30, 2025
+brand: DeadlockHosting
+updated_at: 2026-11-29 00:50

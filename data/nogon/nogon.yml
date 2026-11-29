@@ -1,0 +1,41 @@
+name: Nogon
+description: Personal web search engine with automatic indexing of visited
+  websites. Supports offline local result previews, local files, multi-user
+  handling and optional semantic search. Open source under the AGPL-3.0 license.
+source_url: https://github.com/nogon-dev/nogon
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - semantic-search
+featured: false
+markdown: >-
+  # Nogon
+
+
+  Nogon is a personal web search engine with automatic indexing of visited
+  websites. It supports offline local result previews, local files, multi-user
+  handling and optional semantic search.
+
+
+  ## Deployment
+
+
+  Supports Go, Docker deployment.
+
+
+  ## License
+
+
+  AGPL-3.0 License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: ""
+brand_logo_url: ""
+images: []
+updated_at: 2026-11-29 00:50

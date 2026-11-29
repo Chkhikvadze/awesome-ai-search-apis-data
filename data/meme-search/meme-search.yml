@@ -1,0 +1,42 @@
+name: Meme Search
+description: AI-powered meme search engine. Automatically extracts descriptions
+  from images using vision-language models, then indexes with vector embeddings
+  for semantic and keyword search. Open source under the Apache-2.0 license.
+source_url: https://github.com/johnlindquist/meme-search
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - ai-powered
+  - semantic-search
+featured: false
+markdown: >-
+  # Meme Search
+
+
+  Meme Search is an AI-powered meme search engine that automatically extracts
+  descriptions from images using vision-language models, then indexes with
+  vector embeddings for semantic and keyword search.
+
+
+  ## Deployment
+
+
+  Supports Docker deployment.
+
+
+  ## License
+
+
+  Apache-2.0 License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: ""
+brand_logo_url: ""
+images: []
+updated_at: 2026-11-29 00:50

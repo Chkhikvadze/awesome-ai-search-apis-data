@@ -1,0 +1,41 @@
+name: bitmagnet
+description: BitTorrent indexer, DHT crawler, content classifier and torrent
+  search engine with web UI, GraphQL API and Servarr stack integration. Open
+  source under the MIT license.
+source_url: https://github.com/bitmagnet-io/bitmagnet
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - p2p
+  - graphql-api
+featured: false
+markdown: >-
+  # bitmagnet
+
+
+  bitmagnet is a BitTorrent indexer, DHT crawler, content classifier and torrent
+  search engine with web UI, GraphQL API and Servarr stack integration.
+
+
+  ## Deployment
+
+
+  Supports Go, Docker deployment.
+
+
+  ## License
+
+
+  MIT License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: ""
+brand_logo_url: ""
+images: []
+updated_at: 2026-11-29 00:50

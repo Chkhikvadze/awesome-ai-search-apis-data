@@ -1,0 +1,38 @@
+name: Amgix
+description: Hybrid search engine built for flexible deployment and real-world
+  messy data. Open source under the AGPL-3.0 license.
+source_url: https://github.com/twelvestars/amgix
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+featured: false
+markdown: >-
+  # Amgix
+
+
+  Amgix is a hybrid search engine built for flexible deployment and real-world
+  messy data.
+
+
+  ## Deployment
+
+
+  Supports Docker and Kubernetes deployment.
+
+
+  ## License
+
+
+  AGPL-3.0 License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: ""
+brand_logo_url: ""
+images: []
+updated_at: 2026-11-29 00:50

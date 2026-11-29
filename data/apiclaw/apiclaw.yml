@@ -1,0 +1,45 @@
+name: APIClaw
+description: APIClaw is a flat-rate OpenAI-compatible AI API launched in
+  September 2026 that supports Claude, GPT, Kimi, Qwen, DeepSeek, and GLM
+  models. It offers monthly plans from $19 to $129 with a 50 free trial, and is
+  not token-based.
+source_url: https://apiclaw.biz
+category: Search APIs for LLMs
+tags:
+  - API
+  - Paid
+  - OpenAI-compatible
+markdown: >-
+  ## Overview
+
+
+  APIClaw is a flat-rate AI API service that is OpenAI-compatible and supports
+  multiple model providers including Claude, GPT, Kimi, Qwen, DeepSeek, and GLM.
+
+
+  ## Features
+
+
+  - OpenAI-compatible AI API
+
+  - Models: Claude, GPT, Kimi, Qwen, DeepSeek, GLM
+
+  - Flat-rate pricing
+
+
+  ## Pricing
+
+
+  - $19–$129 per month
+
+  - 50 free trial
+
+  - Not token-based
+
+
+  ## Launch Date
+
+
+  September 27, 2026
+brand: APIClaw
+updated_at: 2026-11-29 00:50

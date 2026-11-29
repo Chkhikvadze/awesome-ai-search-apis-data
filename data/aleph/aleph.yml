@@ -1,0 +1,42 @@
+name: Aleph
+description: Tool for indexing large amounts of both documents (PDF, Word, HTML)
+  and structured (CSV, XLS, SQL) data for easy browsing and search. Built with
+  investigative reporting as a primary use case. Open source under the MIT
+  license.
+source_url: https://aleph.occrp.org/
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - documents
+featured: false
+markdown: >-
+  # Aleph
+
+
+  Aleph is a tool for indexing large amounts of both documents (PDF, Word, HTML)
+  and structured (CSV, XLS, SQL) data for easy browsing and search. It is built
+  with investigative reporting as a primary use case.
+
+
+  ## Deployment
+
+
+  Supports Docker and Kubernetes deployment.
+
+
+  ## License
+
+
+  MIT License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: OCCRP
+brand_logo_url: https://www.occrp.org/assets/images/occrp-logo.svg
+images: []
+updated_at: 2026-11-29 00:50

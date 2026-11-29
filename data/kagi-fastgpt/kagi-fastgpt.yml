@@ -1,0 +1,40 @@
+name: Kagi FastGPT
+description: Kagi FastGPT is a private search API service launched in March 2023
+  that provides search capabilities without specifying models. It charges $15
+  USD per 1000 queries with search included in the pricing.
+source_url: https://help.kagi.com/kagi/api/search.html
+category: SERP APIs
+tags:
+  - API
+  - Paid
+  - Private Search
+markdown: >-
+  ## Overview
+
+
+  Kagi FastGPT is a private search API service that provides web search
+  capabilities with a focus on privacy.
+
+
+  ## Features
+
+
+  - Private search
+
+  - API access for search queries
+
+
+  ## Pricing
+
+
+  - $15 USD per 1000 queries
+
+  - Search Price: Included
+
+
+  ## Launch Date
+
+
+  March 26, 2023
+brand: Kagi
+updated_at: 2026-11-29 00:50

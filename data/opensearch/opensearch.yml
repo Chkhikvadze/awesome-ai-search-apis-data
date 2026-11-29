@@ -1,0 +1,31 @@
+name: OpenSearch
+description: Distributed and RESTful search engine. Open source under the
+  Apache-2.0 license.
+source_url: https://opensearch.org/
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - distributed
+featured: true
+markdown: |-
+  # OpenSearch
+
+  OpenSearch is a distributed and RESTful search engine.
+
+  ## Deployment
+
+  Supports Java, Docker, Kubernetes, deb deployment.
+
+  ## License
+
+  Apache-2.0 License.
+
+  ## Repository
+
+  Source code available on GitHub.
+brand: Amazon Web Services
+brand_logo_url: https://opensearch.org/assets/img/logo.svg
+images: []
+updated_at: 2026-11-29 00:50

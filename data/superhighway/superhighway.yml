@@ -1,0 +1,45 @@
+name: Superhighway
+description: Superhighway is a model-agnostic web search API launched in
+  December 2025 that provides JSON endpoints for /search, /news, /images,
+  /scrape, and /research, plus an MCP server. It is not token-based and uses
+  pay-per-call in USDC via x402 on Base, or a free API key.
+source_url: https://superhighway.walls.sh
+category: Crawl & Extract APIs
+tags:
+  - API
+  - Free Plan
+  - Pay-per-call
+markdown: >-
+  ## Overview
+
+
+  Superhighway is a model-agnostic API service that provides JSON endpoints for
+  search, news, images, scraping, and research, designed to work with any LLM.
+
+
+  ## Features
+
+
+  - Model-agnostic (use with any LLM)
+
+  - JSON endpoints: /search, /news, /images, /scrape, /research
+
+  - MCP server (npx -y superhighway-mcp)
+
+
+  ## Pricing
+
+
+  - Not token-based
+
+  - Pay per call in USDC via x402 on Base
+
+  - Free API key available
+
+
+  ## Launch Date
+
+
+  December 1, 2025
+brand: Superhighway
+updated_at: 2026-11-29 00:50

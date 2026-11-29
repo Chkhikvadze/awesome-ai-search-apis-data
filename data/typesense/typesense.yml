@@ -1,0 +1,39 @@
+name: Typesense
+description: Blazing fast, typo-tolerant search engine optimized for developer
+  happiness and ease of use. Open source under the GPL-3.0 license.
+source_url: https://typesense.org/
+category: Open-Source Search Engines
+tags:
+  - open-source
+  - self-hosted
+  - search-engine
+  - typo-tolerant
+featured: true
+markdown: >-
+  # Typesense
+
+
+  Typesense is a blazing fast, typo-tolerant search engine optimized for
+  developer happiness and ease of use.
+
+
+  ## Deployment
+
+
+  Supports C++, Docker, Kubernetes, deb deployment.
+
+
+  ## License
+
+
+  GPL-3.0 License.
+
+
+  ## Repository
+
+
+  Source code available on GitHub.
+brand: Typesense
+brand_logo_url: https://typesense.org/img/logo.png
+images: []
+updated_at: 2026-11-29 00:50

@@ -1,0 +1,47 @@
+name: Vend
+description: Vend is a model-agnostic API launched in September 2026 that
+  returns structured results to any LLM. It provides JSON endpoints for
+  /web-search (DuckDuckGo), /extract (URL-to-markdown), /domain-info, /links,
+  and /table, with an MCP server and no API keys required. Pricing is 0.0001 XNO
+  per call, feeless via x402 (Nano).
+source_url: https://extract.paypercall.dev
+category: Crawl & Extract APIs
+tags:
+  - API
+  - Pay-per-call
+  - No API Keys
+markdown: >-
+  ## Overview
+
+
+  Vend is a model-agnostic API service that provides structured web search and
+  extraction results to any LLM, with no API keys required.
+
+
+  ## Features
+
+
+  - Model-agnostic (returns structured results to any LLM)
+
+  - JSON endpoints: /web-search (DuckDuckGo), /extract (URL-to-markdown),
+  /domain-info, /links, /table
+
+  - MCP server
+
+  - No API keys required
+
+
+  ## Pricing
+
+
+  - 0.0001 XNO per call
+
+  - Feeless via x402 (Nano)
+
+
+  ## Launch Date
+
+
+  September 24, 2026
+brand: Vend
+updated_at: 2026-11-29 00:50
