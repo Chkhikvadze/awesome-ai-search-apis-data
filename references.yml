@@ -1,12 +1,70 @@
-- url: "https://raw.githubusercontent.com/vadimen/awesome_llm_api_with_web_search/HEAD/README.md"
-  title: "GitHub list — vadimen/awesome_llm_api_with_web_search (90★)"
-- url: "https://raw.githubusercontent.com/x-api-dev/awesome-brave-search-api/HEAD/README.md"
-  title: "GitHub list — x-api-dev/awesome-brave-search-api (13★)"
-- url: "https://zapier.com/blog/best-ai-search-engine/"
-  title: "Zapier — The 5 best AI search engines in 2026"
-- url: "https://openalternative.co/categories/infrastructure-operations/search-engines"
-  title: "OpenAlternative — Search Engines"
-- url: "https://awesome-selfhosted.net/tags/search-engines.html"
-  title: "awesome-selfhosted — Search Engines"
-- url: "https://github.com/topics/search-api"
-  title: "GitHub topic — `search-api` (385 repos)"
+- url: https://awesome-selfhosted.net/tags/search-engines.html
+  normalized_url: https://awesome-selfhosted.net/tags/search-engines.html
+  first_seen_at: 2026-11-29T00:41:44.267Z
+  last_attempted_at: 2026-11-29T00:41:44.267Z
+  last_success_at: 2026-11-29T00:41:44.267Z
+  status: success
+  items_created: 13
+  pipeline: agent-pipeline
+- url: https://exa.ai
+  normalized_url: https://exa.ai/
+  first_seen_at: 2026-11-29T00:46:20.180Z
+  last_attempted_at: 2026-11-29T00:46:20.180Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://exa.ai"
+- url: https://exa.ai/products/search
+  normalized_url: https://exa.ai/products/search
+  first_seen_at: 2026-11-29T00:46:35.883Z
+  last_attempted_at: 2026-11-29T00:46:35.883Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://exa.ai/products/search"
+- url: https://github.com/topics/search-api
+  normalized_url: https://github.com/topics/search-api
+  first_seen_at: 2026-11-29T00:45:58.783Z
+  last_attempted_at: 2026-11-29T00:45:58.783Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://github.com/topics/search-api"
+- url: https://openalternative.co/categories/infrastructure-operations/search-engines
+  normalized_url: https://openalternative.co/categories/infrastructure-operations/search-engines
+  first_seen_at: 2026-11-29T00:40:28.826Z
+  last_attempted_at: 2026-11-29T00:40:28.826Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://openalternative.co/categories/infrastructure-operations/search-engi\
+    nes"
+- url: https://raw.githubusercontent.com/vadimen/awesome_llm_api_with_web_search/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/vadimen/awesome_llm_api_with_web_search/HEAD/README.md
+  first_seen_at: 2026-11-29T00:35:46.345Z
+  last_attempted_at: 2026-11-29T00:35:46.345Z
+  last_success_at: 2026-11-29T00:35:46.345Z
+  status: success
+  items_created: 9
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/x-api-dev/awesome-brave-search-api/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/x-api-dev/awesome-brave-search-api/HEAD/README.md
+  first_seen_at: 2026-11-29T00:36:35.834Z
+  last_attempted_at: 2026-11-29T00:36:35.834Z
+  last_success_at: 2026-11-29T00:36:35.834Z
+  status: success
+  items_created: 1
+  pipeline: agent-pipeline
+- url: https://zapier.com/blog/best-ai-search-engine/
+  normalized_url: https://zapier.com/blog/best-ai-search-engine
+  first_seen_at: 2026-11-29T00:37:22.736Z
+  last_attempted_at: 2026-11-29T00:37:22.736Z
+  last_success_at: 2026-11-29T00:37:22.736Z
+  status: success
+  items_created: 3
+  pipeline: agent-pipeline
